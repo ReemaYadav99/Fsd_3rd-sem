@@ -1,0 +1,25 @@
+### Get All Books
+GET http://localhost:3005/books
+
+### Add Book
+POST http://localhost:3005/books
+Content-Type: application/json
+
+{
+  "title": "Eloquent JavaScript",
+  "author": "Marijn Haverbeke",
+  "genre": "Programming",
+  "year": 2024,
+  "available": true
+}
+
+### Update Book
+PUT http://localhost:3005/books/1
+Content-Type: application/json
+
+{
+  "available": false
+}
+
+### Delete Book
+DELETE http://localhost:3005/books/5

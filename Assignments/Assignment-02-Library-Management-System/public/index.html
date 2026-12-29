@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">📚</div>
+      <div>
+        <h1>Library Management System</h1>
+        <p>Full-Stack CRUD Application · Assignment 2</p>
+      </div>
+    </div>
+    <div class="stats-inline">
+      <span id="stat-total">0 Books</span>
+      <span id="stat-available" class="pill-green">0 Available</span>
+      <span id="stat-issued" class="pill-amber">0 Issued</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card form-card">
+      <h2 id="form-title">Add New Book</h2>
+      <form id="book-form">
+        <input type="hidden" id="book-id" />
+        <div class="grid">
+          <label>
+            Book Title
+            <input type="text" id="title" placeholder="e.g., Eloquent JavaScript" required />
+          </label>
+          <label>
+            Author
+            <input type="text" id="author" placeholder="e.g., Marijn Haverbeke" required />
+          </label>
+          <label>
+            Genre
+            <input type="text" id="genre" placeholder="e.g., Programming" required />
+          </label>
+          <label>
+            Published Year
+            <input type="number" id="year" min="1500" max="2100" placeholder="2024" required />
+          </label>
+        </div>
+        <div class="form-footer">
+          <label class="checkbox-label">
+            <input type="checkbox" id="available" checked />
+            Available in Library
+          </label>
+          <div class="btn-group">
+            <button type="button" id="cancel-btn" class="btn btn-secondary hidden">Cancel Edit</button>
+            <button type="submit" id="submit-btn" class="btn btn-primary">Add Book</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="list-header">
+        <h2>Book Catalog</h2>
+        <div class="filters">
+          <input type="search" id="search-input" placeholder="Search title, author, or genre..." />
+          <select id="status-filter">
+            <option value="all">All Status</option>
+            <option value="available">Available</option>
+            <option value="issued">Issued</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Genre</th>
+              <th>Year</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="books-tbody"></tbody>
+        </table>
+        <p id="empty-state" class="empty hidden">No books match your search.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="script.js"></script>
+</body>
+</html>

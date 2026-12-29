@@ -1,0 +1,53 @@
+query SearchDelhiToKolkata {
+  searchTrains(source: "Delhi", destination: "Kolkata") {
+    id
+    trainNumber
+    name
+    availableSeats
+  }
+}
+
+query BookingDetails {
+  bookingByPNR(pnr: "PNR100001") {
+    pnr
+    seatClass
+    status
+    train {
+      name
+      availableSeats
+    }
+    passenger {
+      name
+      age
+      bookings {
+        pnr
+        status
+      }
+    }
+  }
+}
+
+mutation BookSeat {
+  bookTicket(input: {
+    trainId: "T1"
+    passengerName: "Ananya Gupta"
+    passengerAge: 21
+    seatClass: AC_3
+  }) {
+    pnr
+    status
+    train {
+      availableSeats
+    }
+  }
+}
+
+mutation CancelSeat {
+  cancelTicket(pnr: "PNR100002") {
+    pnr
+    status
+    train {
+      availableSeats
+    }
+  }
+}

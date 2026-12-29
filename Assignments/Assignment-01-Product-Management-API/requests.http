@@ -1,0 +1,31 @@
+### Get All Products
+GET http://localhost:3000/products
+
+### Get Product by ID
+GET http://localhost:3000/products/1
+
+### Filter by Category
+GET http://localhost:3000/products/category/Electronics
+
+### Add New Product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "name": "USB-C Hub",
+  "category": "Electronics",
+  "price": 1799,
+  "quantity": 18
+}
+
+### Update Product
+PUT http://localhost:3000/products/1
+Content-Type: application/json
+
+{
+  "price": 3299,
+  "quantity": 12
+}
+
+### Delete Product
+DELETE http://localhost:3000/products/6

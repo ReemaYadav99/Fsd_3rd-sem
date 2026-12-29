@@ -1,0 +1,7 @@
+[
+  { "name": "Roshani Singh", "age": 20, "course": "B.Tech CSE", "email": "roshani@example.com" },
+  { "name": "Aarav Sharma", "age": 22, "course": "B.Tech IT", "email": "aarav@example.com" },
+  { "name": "Priya Verma", "age": 19, "course": "B.Tech ECE", "email": "priya@example.com" },
+  { "name": "Kabir Mehta", "age": 23, "course": "B.Tech CSE", "email": "kabir@example.com" },
+  { "name": "Ananya Gupta", "age": 21, "course": "B.Tech AI", "email": "ananya@example.com" }
+]

@@ -1,0 +1,28 @@
+{
+  "info": {
+    "name": "Assignment 2 - Library Management System API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Get All Books", "request": { "method": "GET", "url": "http://localhost:3005/books" } },
+    {
+      "name": "Add Book",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"title\": \"Eloquent JavaScript\",\n  \"author\": \"Marijn Haverbeke\",\n  \"genre\": \"Programming\",\n  \"year\": 2024,\n  \"available\": true\n}" },
+        "url": "http://localhost:3005/books"
+      }
+    },
+    {
+      "name": "Toggle Availability",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"available\": false\n}" },
+        "url": "http://localhost:3005/books/1"
+      }
+    },
+    { "name": "Delete Book", "request": { "method": "DELETE", "url": "http://localhost:3005/books/5" } }
+  ]
+}

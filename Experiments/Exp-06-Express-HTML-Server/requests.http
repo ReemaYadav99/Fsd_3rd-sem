@@ -1,0 +1,11 @@
+### Home Page
+GET http://localhost:3002/
+
+### About Page
+GET http://localhost:3002/about
+
+### Contact Page
+GET http://localhost:3002/contact
+
+### 404 Fallback Page
+GET http://localhost:3002/nonexistent

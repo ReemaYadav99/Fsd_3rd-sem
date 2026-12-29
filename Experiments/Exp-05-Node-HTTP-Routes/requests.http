@@ -1,0 +1,22 @@
+### GET all items
+GET http://localhost:3001/items
+
+### POST create item
+POST http://localhost:3001/items
+Content-Type: application/json
+
+{
+  "title": "Test Node.js HTTP routes",
+  "completed": false
+}
+
+### PUT update item
+PUT http://localhost:3001/items/3
+Content-Type: application/json
+
+{
+  "completed": true
+}
+
+### DELETE item
+DELETE http://localhost:3001/items/3

@@ -1,0 +1,12 @@
+{
+  "name": "exp-06-express-html-server",
+  "version": "1.0.0",
+  "description": "Experiment 6: Express.js server serving HTML files using the fs module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

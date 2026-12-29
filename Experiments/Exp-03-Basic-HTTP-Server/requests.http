@@ -1,0 +1,2 @@
+### Basic Hello World Request
+GET http://localhost:3000/

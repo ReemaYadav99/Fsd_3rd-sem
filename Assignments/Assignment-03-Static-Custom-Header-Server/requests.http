@@ -1,0 +1,11 @@
+### Plain Text Greeting (200)
+GET http://localhost:3000/
+
+### HTML About Page (200)
+GET http://localhost:3000/about
+
+### JSON Server Info (200)
+GET http://localhost:3000/info
+
+### Not Found (404)
+GET http://localhost:3000/unknown

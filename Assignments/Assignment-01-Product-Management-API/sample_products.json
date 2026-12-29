@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Mechanical Keyboard", "category": "Electronics", "price": 3499, "quantity": 15 },
+  { "id": 2, "name": "Wireless Mouse", "category": "Electronics", "price": 1299, "quantity": 30 },
+  { "id": 3, "name": "Node.js Design Patterns", "category": "Books", "price": 899, "quantity": 20 },
+  { "id": 4, "name": "Study Desk Lamp", "category": "Home", "price": 1599, "quantity": 12 },
+  { "id": 5, "name": "Cotton Hoodie", "category": "Clothing", "price": 1999, "quantity": 25 }
+]

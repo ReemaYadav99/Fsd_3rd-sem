@@ -1,0 +1,28 @@
+{
+  "info": {
+    "name": "Exp-09 Express MongoDB Student REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Get All Students", "request": { "method": "GET", "url": "http://localhost:5000/students" } },
+    {
+      "name": "Create Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"name\": \"Roshani Singh\",\n  \"age\": 20,\n  \"course\": \"B.Tech CSE\",\n  \"email\": \"roshani@example.com\"\n}" },
+        "url": "http://localhost:5000/students"
+      }
+    },
+    {
+      "name": "Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"age\": 21\n}" },
+        "url": "http://localhost:5000/students/:id"
+      }
+    },
+    { "name": "Delete Student", "request": { "method": "DELETE", "url": "http://localhost:5000/students/:id" } }
+  ]
+}

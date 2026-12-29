@@ -1,0 +1,38 @@
+### Health Check
+GET http://localhost:5050/api/health
+
+### Active Storage Mode
+GET http://localhost:5050/api/students/meta
+
+### List Students (sorted + paginated)
+GET http://localhost:5050/api/students?sortBy=name&order=asc&page=1&limit=10
+
+### Analytics Breakdown
+GET http://localhost:5050/api/students/stats
+
+### Get Single Student
+GET http://localhost:5050/api/students/s-1001
+
+### Add New Student
+POST http://localhost:5050/api/students
+Content-Type: application/json
+
+{
+  "rollNo": "25CS088",
+  "name": "Meera Nair",
+  "email": "meera.nair@campus.edu",
+  "course": "B.Tech CSE",
+  "year": 2,
+  "age": 20,
+  "status": "Active"
+}
+
+### Bulk Import Students
+POST http://localhost:5050/api/students/bulk
+Content-Type: application/json
+
+{
+  "students": [
+    { "rollNo": "25IT077", "name": "Dev Patel", "email": "dev.patel@campus.edu", "course": "B.Tech IT", "year": 1, "age": 19, "status": "Active" }
+  ]
+}

@@ -1,0 +1,30 @@
+### Add New Student (201 Created)
+POST http://localhost:5001/students
+Content-Type: application/json
+
+{
+  "name": "Roshani Singh",
+  "email": "roshani@campus.edu",
+  "age": 20,
+  "course": "B.Tech CSE"
+}
+
+### Get All Students
+GET http://localhost:5001/students
+
+### Filter Students minAge=20
+GET http://localhost:5001/students?minAge=20
+
+### Get Student by ID
+GET http://localhost:5001/students/<OBJECT_ID>
+
+### Update Student using $set
+PUT http://localhost:5001/students/<OBJECT_ID>
+Content-Type: application/json
+
+{
+  "age": 21
+}
+
+### Delete Student
+DELETE http://localhost:5001/students/<OBJECT_ID>

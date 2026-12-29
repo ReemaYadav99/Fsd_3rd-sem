@@ -1,0 +1,26 @@
+query GetAllStudents {
+  hello
+  students {
+    id
+    name
+    course
+    age
+  }
+}
+
+query GetSingleStudent {
+  student(id: "1") {
+    id
+    name
+    course
+  }
+}
+
+mutation CreateStudent {
+  addStudent(name: "Ananya Gupta", course: "B.Tech AI", age: 20) {
+    id
+    name
+    course
+    age
+  }
+}

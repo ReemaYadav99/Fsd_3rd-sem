@@ -1,0 +1,15 @@
+### Query Greeting & Students
+POST http://localhost:4000/graphql
+Content-Type: application/json
+
+{
+  "query": "{ hello students { id name course age } }"
+}
+
+### Mutation Add Student
+POST http://localhost:4000/graphql
+Content-Type: application/json
+
+{
+  "query": "mutation { addStudent(name: \"Priya Verma\", course: \"B.Tech CSE\", age: 20) { id name course age } }"
+}

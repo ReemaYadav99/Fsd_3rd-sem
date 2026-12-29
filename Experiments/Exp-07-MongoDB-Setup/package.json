@@ -1,0 +1,13 @@
+{
+  "name": "exp-07-mongodb-setup",
+  "version": "1.0.0",
+  "description": "Experiment 7: Connect to MongoDB and create studentDB.students collection",
+  "main": "createDB.js",
+  "scripts": {
+    "start": "node createDB.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.9.5"
+  }
+}

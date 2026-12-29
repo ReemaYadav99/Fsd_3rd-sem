@@ -1,0 +1,32 @@
+{
+  "info": {
+    "name": "CampusFlow SMS Full-Stack API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Health Check", "request": { "method": "GET", "url": "http://localhost:5050/api/health" } },
+    { "name": "Storage Meta", "request": { "method": "GET", "url": "http://localhost:5050/api/students/meta" } },
+    { "name": "Analytics Stats", "request": { "method": "GET", "url": "http://localhost:5050/api/students/stats" } },
+    { "name": "List Students (Sorted & Paginated)", "request": { "method": "GET", "url": "http://localhost:5050/api/students?sortBy=name&order=asc&page=1&limit=10" } },
+    { "name": "Get Student By ID", "request": { "method": "GET", "url": "http://localhost:5050/api/students/s-1001" } },
+    {
+      "name": "Add Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"rollNo\": \"25CS088\",\n  \"name\": \"Meera Nair\",\n  \"email\": \"meera.nair@campus.edu\",\n  \"course\": \"B.Tech CSE\",\n  \"year\": 2,\n  \"age\": 20,\n  \"status\": \"Active\"\n}" },
+        "url": "http://localhost:5050/api/students"
+      }
+    },
+    {
+      "name": "Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"status\": \"Graduated\"\n}" },
+        "url": "http://localhost:5050/api/students/:id"
+      }
+    },
+    { "name": "Delete Student", "request": { "method": "DELETE", "url": "http://localhost:5050/api/students/:id" } }
+  ]
+}

@@ -1,0 +1,24 @@
+### Get All Students
+GET http://localhost:5000/students
+
+### Add Student
+POST http://localhost:5000/students
+Content-Type: application/json
+
+{
+  "name": "Roshani Singh",
+  "age": 20,
+  "course": "B.Tech CSE",
+  "email": "roshani@example.com"
+}
+
+### Update Student (replace ID)
+PUT http://localhost:5000/students/<OBJECT_ID>
+Content-Type: application/json
+
+{
+  "age": 21
+}
+
+### Delete Student (replace ID)
+DELETE http://localhost:5000/students/<OBJECT_ID>

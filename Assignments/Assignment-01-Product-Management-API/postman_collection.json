@@ -1,0 +1,30 @@
+{
+  "info": {
+    "name": "Assignment 1 - Product Management REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Get All Products", "request": { "method": "GET", "url": "http://localhost:3000/products" } },
+    { "name": "Get Product By ID", "request": { "method": "GET", "url": "http://localhost:3000/products/1" } },
+    { "name": "Filter By Category", "request": { "method": "GET", "url": "http://localhost:3000/products/category/Electronics" } },
+    {
+      "name": "Add Product",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"name\": \"USB-C Hub\",\n  \"category\": \"Electronics\",\n  \"price\": 1799,\n  \"quantity\": 18\n}" },
+        "url": "http://localhost:3000/products"
+      }
+    },
+    {
+      "name": "Update Product",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"price\": 3299\n}" },
+        "url": "http://localhost:3000/products/1"
+      }
+    },
+    { "name": "Delete Product", "request": { "method": "DELETE", "url": "http://localhost:3000/products/6" } }
+  ]
+}
